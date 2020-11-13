@@ -7,7 +7,8 @@ Grupo compuesto por:
 
 ## 1. Descripción del proyecto
 
-**1.1. Introducción **
+**1.1. Introducción**
+
 
 **1.2. Objetivo del proyecto **
 
