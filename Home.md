@@ -5,6 +5,10 @@ Grupo compuesto por:
 * Raisa Alejandra Silva Plata
 * Cesar Ernesto Illanes Argote
 
-## Tabla de contenidos
+## 1. Descripción del proyecto
 
-1. 
+**1.1. Introducción **
+
+**1.2. Objetivo del proyecto **
+
+**1.3. Requerimientos Generales **
