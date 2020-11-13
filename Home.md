@@ -7,9 +7,8 @@ Grupo compuesto por:
 
 ## 1. Descripción del proyecto
 
-**1.1. Introducción**
+### 1.1. Introducción
 
+### 1.2. Objetivo del proyecto
 
-**1.2. Objetivo del proyecto**
-
-**1.3. Requerimientos Generales**
+### 1.3. Requerimientos Generales
