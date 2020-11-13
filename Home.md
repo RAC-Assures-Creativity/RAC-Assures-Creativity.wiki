@@ -1,4 +1,4 @@
-# ¡Bienvenido a la wiki de **RAC-Assures-Creativity**!
+# ¡Bienvenido a la wiki de **RAC Assures Creativity**!
 
 Grupo compuesto por: 
 * Roberto Pablo Cuevas Pinto
@@ -41,11 +41,11 @@ Grupo compuesto por:
 
 ## [6. Manejo de Proyectos](https://github.com/RAC-Assures-Creativity/RAC-Assures-Creativity/wiki/6.-Manejo-de-Proyectos)
 
-### &nbsp;&nbsp;&nbsp;&nbsp;[6.1 Ceremonias de Scrum](https://github.com/RAC-Assures-Creativity/RAC-Assures-Creativity/wiki/6.-Manejo-de-Proyectos#61-ceremonias-de-scrum)
+### &nbsp;&nbsp;&nbsp;&nbsp;[6.1. Ceremonias de Scrum](https://github.com/RAC-Assures-Creativity/RAC-Assures-Creativity/wiki/6.-Manejo-de-Proyectos#61-ceremonias-de-scrum)
 
-### &nbsp;&nbsp;&nbsp;&nbsp;[6.2 Historias de Usuario](https://github.com/RAC-Assures-Creativity/RAC-Assures-Creativity/wiki/6.-Manejo-de-Proyectos#62-historias-de-usuario)
+### &nbsp;&nbsp;&nbsp;&nbsp;[6.2. Historias de Usuario](https://github.com/RAC-Assures-Creativity/RAC-Assures-Creativity/wiki/6.-Manejo-de-Proyectos#62-historias-de-usuario)
 
-### &nbsp;&nbsp;&nbsp;&nbsp;[6.3 Comentarios en historias de Usuario](https://github.com/RAC-Assures-Creativity/RAC-Assures-Creativity/wiki/6.-Manejo-de-Proyectos#63-comentarios-en-historias-de-usuario)
+### &nbsp;&nbsp;&nbsp;&nbsp;[6.3. Comentarios en historias de Usuario](https://github.com/RAC-Assures-Creativity/RAC-Assures-Creativity/wiki/6.-Manejo-de-Proyectos#63-comentarios-en-historias-de-usuario)
 
-### &nbsp;&nbsp;&nbsp;&nbsp;[6.4 Labels y Estimaciones de Historias de Usuario](https://github.com/RAC-Assures-Creativity/RAC-Assures-Creativity/wiki/6.-Manejo-de-Proyectos#64-labels-y-estimaciones-de-historias-de-usuario)
+### &nbsp;&nbsp;&nbsp;&nbsp;[6.4. Labels y Estimaciones de Historias de Usuario](https://github.com/RAC-Assures-Creativity/RAC-Assures-Creativity/wiki/6.-Manejo-de-Proyectos#64-labels-y-estimaciones-de-historias-de-usuario)
 
