@@ -12,3 +12,12 @@ Grupo compuesto por:
 ### 1.2. Objetivo del proyecto
 
 ### 1.3. Requerimientos Generales
+
+## 2. Casos de Uso
+
+## 3. Mockups
+
+## 4. Arquitectura de Software
+
+## 5. Scrum
+
