@@ -13,7 +13,7 @@ Grupo compuesto por:
 
 ### 1.3. Requerimientos Generales
 
-## 2. Casos de Uso
+## [2. Casos de Uso](https://github.com/RAC-Assures-Creativity/RAC-Assures-Creativity/wiki/2.-Casos-de-uso)
 
 ## 3. Mockups
 
