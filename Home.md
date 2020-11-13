@@ -15,6 +15,8 @@ Grupo compuesto por:
 
 ### &nbsp;&nbsp;&nbsp;&nbsp;[1.3. Requerimientos Generales](https://github.com/RAC-Assures-Creativity/RAC-Assures-Creativity/wiki/1.-Descripci%C3%B3n-del-Proyecto#13-requerimientos-generales)
 
+### &nbsp;&nbsp;&nbsp;&nbsp;[1.4. Usuarios](https://github.com/RAC-Assures-Creativity/RAC-Assures-Creativity/wiki/1.-Descripci%C3%B3n-del-Proyecto#14-usuarios)
+
 ## [2. Casos de Uso](https://github.com/RAC-Assures-Creativity/RAC-Assures-Creativity/wiki/2.-Casos-de-uso)
 
 ### &nbsp;&nbsp;&nbsp;&nbsp;[2.1. Introducción](https://github.com/RAC-Assures-Creativity/RAC-Assures-Creativity/wiki/2.-Casos-de-uso#21-introducci%C3%B3n)
