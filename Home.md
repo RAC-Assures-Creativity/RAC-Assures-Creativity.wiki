@@ -15,11 +15,11 @@ Grupo compuesto por:
 
 ## [2. Casos de Uso](https://github.com/RAC-Assures-Creativity/RAC-Assures-Creativity/wiki/2.-Casos-de-uso)
 
-## [3. Mockups] (https://github.com/RAC-Assures-Creativity/RAC-Assures-Creativity/wiki/3.-Mockups)
+## [3. Mockups](https://github.com/RAC-Assures-Creativity/RAC-Assures-Creativity/wiki/3.-Mockups)
 
-## [4. Arquitectura de Software] (https://github.com/RAC-Assures-Creativity/RAC-Assures-Creativity/wiki/4.-Arquitectura-de-software)
+## [4. Arquitectura de Software](https://github.com/RAC-Assures-Creativity/RAC-Assures-Creativity/wiki/4.-Arquitectura-de-software)
 
-## [5. Scrum] (https://github.com/RAC-Assures-Creativity/RAC-Assures-Creativity/wiki/5.-Scrum)
+## [5. Scrum](https://github.com/RAC-Assures-Creativity/RAC-Assures-Creativity/wiki/5.-Scrum)
 
-## [6. Manejo de Proyectos] (https://github.com/RAC-Assures-Creativity/RAC-Assures-Creativity/wiki/6.-Manejo-de-Proyectos)
+## [6. Manejo de Proyectos](https://github.com/RAC-Assures-Creativity/RAC-Assures-Creativity/wiki/6.-Manejo-de-Proyectos)
 
