@@ -35,8 +35,20 @@ Grupo compuesto por:
 
 ### &nbsp;&nbsp;&nbsp;&nbsp;[4.4. Arquitectura de back-end Diagrama Tecnologías](https://github.com/RAC-Assures-Creativity/RAC-Assures-Creativity/wiki/4.-Arquitectura-de-software#44-arquitectura-deback-end-diagrama-tecnolog%C3%ADas)
 
+## [5. Diagramas de Base de Datos y de Secuencias](https://github.com/RAC-Assures-Creativity/RAC-Assures-Creativity/wiki/5.-Diagramas-de-Base-de-Datos-y-de-Secuencias)
+
+### &nbsp;&nbsp;&nbsp;&nbsp;[Diagrama: Base de datos](https://github.com/RAC-Assures-Creativity/RAC-Assures-Creativity/wiki/5.-Diagramas-de-Base-de-Datos-y-de-Secuencias#diagrama-base-de-datos)
+
+### &nbsp;&nbsp;&nbsp;&nbsp;[Diagrama: Creación de partida](https://github.com/RAC-Assures-Creativity/RAC-Assures-Creativity/wiki/5.-Diagramas-de-Base-de-Datos-y-de-Secuencias#diagrama-creaci%C3%B3n-de-partida)
+
+### &nbsp;&nbsp;&nbsp;&nbsp;[Diagrama: Login](https://github.com/RAC-Assures-Creativity/RAC-Assures-Creativity/wiki/5.-Diagramas-de-Base-de-Datos-y-de-Secuencias#diagrama-login)
+
+### &nbsp;&nbsp;&nbsp;&nbsp;[Diagrama: Registro de usuario](https://github.com/RAC-Assures-Creativity/RAC-Assures-Creativity/wiki/5.-Diagramas-de-Base-de-Datos-y-de-Secuencias#diagrama-registro-de-usuario)
+
 ## [6. Scrum](https://github.com/RAC-Assures-Creativity/RAC-Assures-Creativity/wiki/6.-Scrum)
 
 ### &nbsp;&nbsp;&nbsp;&nbsp;[5.1. Sprint 1](https://github.com/RAC-Assures-Creativity/RAC-Assures-Creativity/wiki/6.-Scrum#61-sprint-1-tareas-completadas)
 
-### &nbsp;&nbsp;&nbsp;&nbsp;[5.2. Sprint 2](https://github.com/RAC-Assures-Creativity/RAC-Assures-Creativity/wiki/5.-Scrum#62-sprint-2-tareas-completadas)
+### &nbsp;&nbsp;&nbsp;&nbsp;[5.2. Sprint 2](https://github.com/RAC-Assures-Creativity/RAC-Assures-Creativity/wiki/6.-Scrum#62-sprint-2-tareas-completadas)
+
+### &nbsp;&nbsp;&nbsp;&nbsp;[5.3. Sprint 3](https://github.com/RAC-Assures-Creativity/RAC-Assures-Creativity/wiki/6.-Scrum#62-sprint-3-tareas-completadas)
