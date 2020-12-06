@@ -51,4 +51,4 @@ Grupo compuesto por:
 
 ### &nbsp;&nbsp;&nbsp;&nbsp;[5.2. Sprint 2](https://github.com/RAC-Assures-Creativity/RAC-Assures-Creativity/wiki/6.-Scrum#62-sprint-2-tareas-completadas)
 
-### &nbsp;&nbsp;&nbsp;&nbsp;[5.3. Sprint 3](https://github.com/RAC-Assures-Creativity/RAC-Assures-Creativity/wiki/6.-Scrum#62-sprint-3-tareas-completadas)
+### &nbsp;&nbsp;&nbsp;&nbsp;[5.3. Sprint 3](https://github.com/RAC-Assures-Creativity/RAC-Assures-Creativity/wiki/6.-Scrum#63-sprint-3-tareas-completadas)
