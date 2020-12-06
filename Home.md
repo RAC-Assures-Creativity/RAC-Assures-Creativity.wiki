@@ -47,8 +47,8 @@ Grupo compuesto por:
 
 ## [6. Scrum](https://github.com/RAC-Assures-Creativity/RAC-Assures-Creativity/wiki/6.-Scrum)
 
-### &nbsp;&nbsp;&nbsp;&nbsp;[5.1. Sprint 1](https://github.com/RAC-Assures-Creativity/RAC-Assures-Creativity/wiki/6.-Scrum#61-sprint-1-tareas-completadas)
+### &nbsp;&nbsp;&nbsp;&nbsp;[6.1. Sprint 1](https://github.com/RAC-Assures-Creativity/RAC-Assures-Creativity/wiki/6.-Scrum#61-sprint-1-tareas-completadas)
 
-### &nbsp;&nbsp;&nbsp;&nbsp;[5.2. Sprint 2](https://github.com/RAC-Assures-Creativity/RAC-Assures-Creativity/wiki/6.-Scrum#62-sprint-2-tareas-completadas)
+### &nbsp;&nbsp;&nbsp;&nbsp;[6.2. Sprint 2](https://github.com/RAC-Assures-Creativity/RAC-Assures-Creativity/wiki/6.-Scrum#62-sprint-2-tareas-completadas)
 
-### &nbsp;&nbsp;&nbsp;&nbsp;[5.3. Sprint 3](https://github.com/RAC-Assures-Creativity/RAC-Assures-Creativity/wiki/6.-Scrum#63-sprint-3-tareas-completadas)
+### &nbsp;&nbsp;&nbsp;&nbsp;[6.3. Sprint 3](https://github.com/RAC-Assures-Creativity/RAC-Assures-Creativity/wiki/6.-Scrum#63-sprint-3-tareas-completadas)
